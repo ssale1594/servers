@@ -1,0 +1,14 @@
+{
+  "name": "telegram-bot",
+  "version": "1.0.0",
+  "description": "Standalone 24/7 Telegram bot (long polling, no external client required)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "build": "echo 'no build step needed'"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
